@@ -3,9 +3,9 @@ layout: home
 title: Home
 nav_order: 1
 ---
-# Jay Russo | Technical Writing & Instructional Design Portfolio
+# Jay Russo | Technical Writing Portfolio
 
-**Senior Technical Writer | Instructional Designer**
+**Senior Technical Writer**
 Seattle, WA 
 
 *I create docs, training, and AI-ready content that enables enterprise audiences and external customers.*
